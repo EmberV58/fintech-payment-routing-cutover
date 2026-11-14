@@ -1,0 +1,19 @@
+# fintech-payment-routing-cutover
+
+> Typed Python payment routing with an auditable provider cutover decision.
+
+## What this repository proves
+
+User outcome: A compact payment cutover workflow with typed decisions and signed audit notifications.
+Use case: provider routing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.routing.set`
+
+Infrai capabilities used: account.routing.set, account.routing.get
+Runnable entry points: see README.md
+Verification sources: `tests/test_routing.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
